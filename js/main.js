@@ -301,15 +301,23 @@
     if (open) { it.classList.add('open'); $('button', it).setAttribute('aria-expanded', 'true'); }
   }));
 
-  /* ---------- 7. Форма беты ---------- */
+  /* ---------- 7. Форма беты и цели Метрики ---------- */
+  // Record anonymous conversion events, never the email itself.
+  const reachGoal = name => {
+    try { if (typeof window.ym === 'function') window.ym(115173435, 'reachGoal', name); }
+    catch (_) { /* Analytics must not block navigation or the demo form. */ }
+  };
+  // Count channel clicks in the header, menu and footer, including keyboard
+  // activation and middle-button navigation, without changing the link behavior.
+  $$('a[href^="https://dzen.ru/id/6ad6847a8cbaed4f2649ca49"]').forEach(link => {
+    link.addEventListener('click', () => reachGoal('dzen_channel_click'));
+    link.addEventListener('auxclick', e => {
+      if (e.button === 1) reachGoal('dzen_channel_click');
+    });
+  });
   const form = $('.form');
   if (form) {
     const input = $('input', form), err = $('.form__err', form), ok = $('.success');
-    // Demo only: record anonymous conversion events, never the email itself.
-    const reachGoal = name => {
-      try { if (typeof window.ym === 'function') window.ym(115173435, 'reachGoal', name); }
-      catch (_) { /* Analytics must not block the demo form. */ }
-    };
     $('button[type="submit"]', form).addEventListener('click', () => {
       if (!form.hidden) reachGoal('beta_submit_click');
     });
