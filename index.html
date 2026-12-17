@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>МИК — вся медкарта в вашем телефоне</title>
+<!-- adjusted headline weight to match visual Figma mockup -->
+<meta name="claude:search" content="Лендинг мобильного приложения МИК — личной медкарты в телефоне. Страница с анимациями: проявление заголовков, парящие карточки интерфейса, сканер бланка анализа, закреплённый блок с шестью шагами при прокрутке, вопросы и форма записи в бета-тест. Серо-голубой градиент, тёмно-синий текст, оранжевый акцент.">
+<meta name="description" content="Собирайте анализы и заключения из любых клиник в одну карту. Локальный ИИ расшифрует результаты простым языком.">
+
+
+
+<link rel="stylesheet" href="css/styles.css">
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=115173435', 'ym');
+
+    ym(115173435, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<!-- /Yandex.Metrika counter -->
+</head>
+<body id="top">
+<!-- Yandex.Metrika noscript -->
+<noscript><div><img src="https://mc.yandex.ru/watch/115173435" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika noscript -->
+
+<header class="header container">
+  <a class="logo" href="#top" aria-label="МИК"><img src="assets/logo-footer.svg" alt="МИК" width="58.4161" height="16.2"></a>
+  <nav class="nav" aria-label="Основное меню">
+    <a href="#problem">Проблема</a>
+    <a href="#features">Как работает</a>
+    <a href="#faq">Вопросы</a>
+  </nav>
+  <div class="header__actions">
+    <a class="btn btn--light" href="https://dzen.ru/id/6ad6847a8cbaed4f2649ca49?share_to=link" target="_blank" rel="noopener noreferrer">Блог в дзене</a>
+    <a class="btn btn--accent" href="#beta-form">Скачать бету</a>
+  </div>
+  <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu__top container">
+    <a class="logo" href="#top"><img src="assets/logo-footer.svg" alt="МИК" width="58.4161" height="16.2"></a>
+    <button class="menu__close" type="button" aria-label="Закрыть меню"></button>
+  </div>
+  <div class="menu__body container">
+    <nav class="menu__links">
+      <a href="#problem">Проблема<svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="#solution">Решение<svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="#features">Как работает<svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="#faq">Вопросы<svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </nav>
+    <div class="menu__bottom">
+      <a class="btn btn--accent btn--wide" href="#beta-form">Скачать бету</a>
+      <a class="btn btn--light btn--wide" href="https://dzen.ru/id/6ad6847a8cbaed4f2649ca49?share_to=link" target="_blank" rel="noopener noreferrer">Блог в Дзене</a>
+    </div>
+  </div>
+</div>
+
+<main>
+
+  <!-- HERO -->
+  <section class="container">
+    <div class="hero cell" data-cell="hero">
+      <div class="hero__text">
+        <h1 class="h1" data-words>Вся медкарта<br><span class="dim">в вашем телефоне</span></h1>
+        <p class="hero__lead" data-reveal>Собирайте анализы и заключения из любых клиник в одну карту. Локальный ИИ расшифрует результаты простым языком и поможет подготовиться к приёму.</p>
+        <a class="btn btn--white btn--lg" href="#beta-form" data-reveal style="--d:.1s">Скачать бету</a>
+      </div>
+      <div class="glass glass--l float" style="--fd:7s"><i></i>Анализы<br>из любых клиник</div>
+      <div class="glass glass--r float" style="--fd:8s;--dl:-2s"><i></i>Данные не покидают телефон</div>
+      <div class="hero__stage" data-stage>
+        <div class="stage">
+          <img class="pic float pic--sh h-1" src="assets/images/hero-decodings.webp" alt="Новые расшифровки" width="551" height="328" loading="eager" decoding="async" style="width:551px;--fd:6.0s;--dl:-0.0s;--sh:0.32">
+          <img class="pic float pic--sh h-2" src="assets/images/hero-family.webp" alt="Семья" width="356" height="204" loading="eager" decoding="async" style="width:356px;--fd:7.2s;--dl:-1.7s;--sh:0.32">
+          <img class="pic float pic--sh h-3" src="assets/images/hero-blood-type.webp" alt="Группа крови" width="273" height="189" loading="eager" decoding="async" style="width:273px;--fd:8.4s;--dl:-3.4s;--sh:0.4">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLEM -->
+  <section class="section container" id="problem">
+    <h2 class="h2 sec-head" data-words>Медицинские данные<br>разрознены <span class="acc">по разным местам</span></h2>
+    <div class="problem"><div class="problem__track cell" data-cell="problem">
+      <article class="pcell" style="--i:0"><div class="pcell__top"><span>01</span><i></i></div><div><h3>Лаборатория</h3><p>Анализы в личном кабинете, пароль от которого давно забыт</p></div></article>
+      <article class="pcell" style="--i:1"><div class="pcell__top"><span>02</span><i></i></div><div><h3>Поликлиника</h3><p>Бумажная карта хранится в регистратуре, домой её не выдают</p></div></article>
+      <article class="pcell" style="--i:2"><div class="pcell__top"><span>03</span><i></i></div><div><h3>Галерея</h3><p>Фото справок теряются среди скриншотов и картинок</p></div></article>
+      <article class="pcell" style="--i:3"><div class="pcell__top"><span>04</span><i></i></div><div><h3>Память</h3><p>«Кажется, ферритин был низкий… или это было в прошлом году?»</p></div></article>
+    </div></div>
+  </section>
+
+  <!-- SOLUTION -->
+  <section class="section container" id="solution">
+    <h2 class="h2 sec-head" data-words>МИК — медкарта,<br>которую вы <span class="acc">ведёте сами</span></h2>
+    <div class="solution">
+      <article class="scan cell" data-cell="solA" data-scan>
+        <div class="scan__text">
+          <h3>Расшифровка<br>простым языком</h3>
+          <p>Локальный ИИ читает фото и PDF, объясняет каждый показатель и отмечает отклонения</p>
+        </div>
+        <div class="chip-status"><i></i><span data-scan-status>Фото бланка</span></div>
+        <div class="doc">
+          <div class="doc__layer doc__raw" aria-hidden="true"></div>
+          <div class="doc__layer doc__clear">
+            <div class="doc__head"><b>Общий анализ крови</b><small>Лаборатория · 12 окт</small></div>
+            <div class="doc__row hot"><div><b>Гемоглобин</b><small>ниже нормы</small></div><b>112 г/л</b></div>
+            <div class="doc__row hot"><div><b>Ферритин</b><small>ниже нормы</small></div><b>9 нг/мл</b></div>
+            <div class="doc__row"><div><b>Лейкоциты</b><small>в норме</small></div><b>6,1 ×10⁹/л</b></div>
+            <div class="doc__row"><div><b>СОЭ</b><small>в норме</small></div><b>8 мм/ч</b></div>
+          </div>
+          <div class="doc__line" aria-hidden="true"></div>
+        </div>
+      </article>
+      <div class="solution__col">
+        <article class="scard scard--light cell" data-cell="solB" data-reveal>
+          <div class="row between"><i class="dot"></i><div class="tags"><span>II (A) Rh+</span><span>Пенициллин</span><span>Фото</span><span>PDF</span></div></div>
+          <div><h3>Карту ведёте вы</h3><p>Заполняете профиль — группа крови, аллергии, хронические заболевания и добавляете документы <span class="nb">из любых клиник в любом порядке</span></p></div>
+        </article>
+        <article class="scard scard--dark cell" data-cell="solC" data-reveal style="--d:.12s">
+          <div class="row between"><i class="dot dot--w"></i><small>0 байт в облаке</small></div>
+          <div><h3>Всё хранится только на телефоне</h3><p>Без облака и серверов: распознавание и расшифровка работают на устройстве. Даже команда МИК не видит ваши анализы</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES (pinned scroll) -->
+  <section class="section" id="features">
+    <div class="container"><h2 class="h2 sec-head" data-words>Что вы сможете<br><span class="acc">вместе с МИК</span></h2></div>
+    <div class="fscroll">
+      <div class="fsticky">
+        <div class="panel cell" data-cell="panel">
+          <div class="panel__info">
+            <div class="panel__count"><b data-count>01</b><span>/ 06</span>
+            </div>
+            <div class="panel__copy">
+              <div class="fstate"><h3>Профиль здоровья</h3><p>Группа крови, аллергии, хронические заболевания, прививки и экстренный контакт — заполняете один раз, и главное о вас всегда под рукой.</p><div class="chips"><span>Группа крови</span><span>Аллергии</span><span>Хронические</span><span>Прививки</span><span>Лекарства</span><span>Экстренный контакт</span></div></div>
+              <div class="fstate"><h3>Все документы<br>в одном месте</h3><p>Анализы, заключения, исследования, прививки, рецепты и выписки из любых клиник. МИК сам разложит их по папкам.</p><div class="chips"><span>Анализы</span><span>Заключения</span><span>Исследования</span><span>Вакцинация</span><span>Рецепты</span><span>Выписки</span></div></div>
+              <div class="fstate"><h3>Сфотографировал<br>и готово</h3><p>Наведите камеру на бумажную справку или добавьте PDF. Локальный ИИ распознает дату, клинику и все показатели — без интернета.</p><div class="chips"><span>Фото</span><span>PDF</span><span>Скан</span><span>Без интернета</span></div></div>
+              <div class="fstate"><h3>Расшифровка<br>простым языком</h3><p>Каждый показатель — с нормой и понятным объяснением. Отклонения подсвечены, рядом — о чём стоит спросить врача.</p><div class="chips"><span>Нормы</span><span>Отклонения</span><span>Объяснения</span><span>Это не диагноз</span></div></div>
+              <div class="fstate"><h3>Аналитика за всё время</h3><p>Все анализы на одной диаграмме: сколько показателей в норме, что улучшилось и что требует внимания — за год, три года или всё время.</p><div class="chips"><span>Сводка</span><span>Все показатели</span><span>Тренды</span><span>Любой период</span></div></div>
+              <div class="fstate"><h3>Готово к приёму</h3><p>Сводка по теме визита, вопросы врачу и нужные документы собираются в один экран. Останется показать его врачу.</p><div class="chips"><span>Сводка</span><span>Вопросы врачу</span><span>Документы</span><span>Показать врачу</span></div></div>
+            </div>
+            <button class="btn btn--white panel__skip" type="button" data-skip><span>Пропустить</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </div>
+
+          <div class="panel__stage" data-stage>
+            <div class="stage">
+              <!-- 01 Профиль -->
+              <div class="sstate">
+                <img class="pic float" src="assets/images/profile-history-backdrop.webp" alt="" width="428" height="374" loading="eager" decoding="async" style="left:257px;top:382px;width:428px;--fd:7.2s;--dl:-1.7s">
+                <img class="pic float pic--sh" src="assets/images/profile-medical-history.webp" alt="Медицинская история" width="458" height="380" loading="eager" decoding="async" style="left:214px;top:401px;width:458px;--fd:7.2s;--dl:-1.7s;--sh:0.35">
+                <img class="pic float" src="assets/images/profile-card-backdrop.webp" alt="" width="436" height="211" loading="eager" decoding="async" style="left:109px;top:59px;width:436px;--fd:6.6s;--dl:-0.1s">
+                <img class="pic float pic--sh" src="assets/images/profile-card.webp" alt="Профиль" width="474" height="225" loading="eager" decoding="async" style="left:124px;top:71px;width:474px;--fd:6.6s;--dl:-0.1s;--sh:0.4">
+                <img class="pic float pic--sh" src="assets/images/profile-allergies.webp" alt="Аллергии" width="272" height="188" loading="eager" decoding="async" style="left:64px;top:261px;width:272px;--fd:7.8s;--dl:-1.8s;--sh:0.4">
+                <img class="pic float pic--sh" src="assets/images/profile-blood-type.webp" alt="Группа крови" width="273" height="189" loading="eager" decoding="async" style="left:519px;top:306px;width:273px;--fd:6.0s;--dl:-3.5s;--sh:0.4">
+                <img class="pic float pic--sh" src="assets/images/profile-height-weight.webp" alt="Рост и вес" width="254" height="178" loading="eager" decoding="async" style="left:544px;top:136px;width:254px;--fd:7.2s;--dl:-0.2s;opacity:0.85;--sh:0.3">
+              </div>
+              <!-- 02 Документы -->
+              <div class="sstate">
+                <img class="pic float pic--sh" src="assets/images/documents-tests.webp" alt="Анализы" width="204" height="188" loading="lazy" decoding="async" style="left:90px;top:125px;width:204px;--fd:6.0s;--dl:-0.0s;--sh:0.35">
+                <img class="pic float pic--sh" src="assets/images/documents-reports.webp" alt="Заключения" width="204" height="188" loading="lazy" decoding="async" style="left:227px;top:625px;width:204px;--fd:7.2s;--dl:-1.7s;--sh:0.35">
+                <img class="pic float pic--sh" src="assets/images/documents-studies.webp" alt="Исследования" width="204" height="188" loading="lazy" decoding="async" style="left:28px;top:436px;width:204px;--fd:8.4s;--dl:-3.4s;opacity:0.9;--sh:0.3">
+                <img class="pic float pic--sh" src="assets/images/documents-prescriptions.webp" alt="Рецепты" width="204" height="188" loading="lazy" decoding="async" style="left:373px;top:46px;width:204px;--fd:6.6s;--dl:-0.1s;opacity:0.88;--sh:0.3">
+                <img class="pic float" src="assets/images/documents-recent-backdrop.webp" alt="" width="476" height="415" loading="lazy" decoding="async" style="left:317px;top:215px;width:476px;--fd:6.0s;--dl:-3.5s">
+                <img class="pic float pic--sh" src="assets/images/documents-recent.webp" alt="Недавние документы" width="520" height="452" loading="lazy" decoding="async" style="left:253px;top:230px;width:520px;--fd:6.0s;--dl:-3.5s;--sh:0.35">
+              </div>
+              <!-- 03 Скан -->
+              <div class="sstate">
+                <div class="pic float cam" style="left:59px;top:67px;width:420px;height:487px;--fd:6.0s;--dl:-0.0s">
+                  <img class="pic--sh" src="assets/images/scan-camera.webp" alt="Камера наведена на бланк анализа" width="420" height="487" loading="lazy" decoding="async" style="--sh:0.25">
+                  <i class="cam__scan" aria-hidden="true"></i>
+                </div>
+                <img class="pic float" src="assets/images/scan-recognition-backdrop.webp" alt="" width="476" height="377" loading="lazy" decoding="async" style="left:323px;top:347px;width:476px;--fd:8.4s;--dl:-3.4s">
+                <img class="pic float pic--sh" src="assets/images/scan-recognition.webp" alt="Распознаём документ" width="520" height="410" loading="lazy" decoding="async" style="left:277px;top:369px;width:520px;--fd:8.4s;--dl:-3.4s;--sh:0.35">
+              </div>
+              <!-- 04 Расшифровка -->
+              <div class="sstate">
+                <img class="pic float pic--sh" src="assets/images/decoding-indicators.webp" alt="Показатели" width="472" height="462" loading="lazy" decoding="async" style="left:229px;top:142px;width:472px;--fd:6.0s;--dl:-0.0s;--sh:0.3">
+                <img class="pic float pic--sh" src="assets/images/decoding-local-processing.webp" alt="Обработано на устройстве" width="304" height="116" loading="lazy" decoding="async" style="left:147px;top:49px;width:304px;--fd:7.2s;--dl:-1.7s;--sh:0.2">
+                <img class="pic float pic--sh" src="assets/images/decoding-plain-language.webp" alt="Простыми словами" width="472" height="215" loading="lazy" decoding="async" style="left:100px;top:561px;width:472px;--fd:8.4s;--dl:-3.4s;--sh:0.22">
+              </div>
+              <!-- 05 Аналитика -->
+              <div class="sstate">
+                <img class="pic float" src="assets/images/analytics-backdrop.webp" alt="" width="476" height="449" loading="lazy" decoding="async" style="left:318px;top:143px;width:476px;--fd:7.2s;--dl:-1.7s">
+                <img class="pic float pic--sh" src="assets/images/analytics-yearly-tests.webp" alt="Анализы по годам" width="520" height="510" loading="lazy" decoding="async" style="left:257px;top:165px;width:520px;--fd:7.2s;--dl:-1.7s;--sh:0.35">
+                <img class="pic float pic--sh" src="assets/images/analytics-period.webp" alt="Период" width="472" height="131" loading="lazy" decoding="async" style="left:275px;top:42px;width:472px;--fd:8.4s;--dl:-3.4s;--sh:0.2">
+                <img class="pic float pic--sh" src="assets/images/analytics-summary.webp" alt="Сводка" width="472" height="240" loading="lazy" decoding="async" style="left:-21px;top:539px;width:472px;--fd:6.6s;--dl:-0.1s;--sh:0.18">
+              </div>
+              <!-- 06 К приёму -->
+              <div class="sstate">
+                <img class="pic float" src="assets/images/appointment-summary-backdrop.webp" alt="" width="476" height="485" loading="lazy" decoding="async" style="left:303px;top:28px;width:476px;--fd:7.2s;--dl:-1.7s">
+                <img class="pic float pic--sh" src="assets/images/appointment-doctor-summary.webp" alt="Сводка для врача" width="520" height="530" loading="lazy" decoding="async" style="left:257px;top:50px;width:520px;--fd:7.2s;--dl:-1.7s;--sh:0.35">
+                <img class="pic float pic--sh" src="assets/images/appointment-next-visit.webp" alt="Ближайший приём" width="472" height="254" loading="lazy" decoding="async" style="left:24px;top:539px;width:472px;--fd:8.4s;--dl:-3.4s;--sh:0.3">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section container" id="faq">
+    <h2 class="h2 sec-head" data-words>Ответы <span class="keep-words">на <span class="acc">вопросы</span></span></h2>
+    <div class="faq sec-body">
+      <div class="faq__item open"><button type="button" aria-expanded="true"><span>Где хранятся мои данные?</span><i></i></button><div class="faq__a"><div><p>Только на вашем телефоне. Документы распознаёт и расшифровывает локальный ИИ, поэтому они никуда не отправляются.</p></div></div></div>
+      <div class="faq__item"><button type="button" aria-expanded="false"><span>МИК заменяет врача?</span><i></i></button><div class="faq__a"><div><p>Нет. МИК не ставит диагнозы: он объясняет показатели и помогает подготовиться к приёму.</p></div></div></div>
+      <div class="faq__item"><button type="button" aria-expanded="false"><span>Какие документы можно загрузить?</span><i></i></button><div class="faq__a"><div><p>Анализы, заключения, исследования, прививки, рецепты и выписки из любых клиник — фото или PDF.</p></div></div></div>
+      <div class="faq__item"><button type="button" aria-expanded="false"><span>Как попасть в бета-версию?</span><i></i></button><div class="faq__a"><div><p>Оставьте почту в форме ниже — пришлём приглашение и расскажем, как всё устроено.</p></div></div></div>
+    </div>
+  </section>
+
+  <!-- BETA -->
+  <section class="section container" id="beta">
+    <div class="beta cell" id="beta-form" data-cell="beta">
+      <div class="beta__in">
+        <h2 class="h2" data-words>Станьте одним<br><span class="dim">из первых</span></h2>
+        <p data-reveal>Откроем бета-версию для небольшой группы. Оставьте почту — пришлём приглашение и расскажем, как всё устроено.</p>
+        <form class="form" novalidate data-reveal style="--d:.1s">
+          <label class="sr" for="email">Ваш email</label>
+          <input class="ym-disable-keys ym-hide-content" id="email" name="email" type="email" placeholder="Ваш email" autocomplete="email" required>
+          <button class="btn btn--accent" type="submit">Хочу в бету</button>
+          <p class="form__err" role="alert" hidden>Проверьте адрес: похоже, в нём ошибка</p>
+        </form>
+        <div class="success" role="status" hidden>
+          <span class="success__ic"></span>
+          <div><b>Вы в списке</b><p>Приглашение придёт на <span data-mail></span></p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer container">
+  <div class="footer__top">
+    <div class="footer__cols">
+      <div><small>Разделы</small><a href="#problem">Проблема</a><a href="#solution">Решение</a><a href="#features">Как работает</a><a href="#features">Преимущества</a></div>
+      <div><small>Связь</small><a href="https://dzen.ru/id/6ad6847a8cbaed4f2649ca49?share_to=link" target="_blank" rel="noopener noreferrer">Канал в Дзене</a><a href="#beta-form">Бета-тест</a><a href="#beta">Написать нам</a></div>
+    </div>
+  </div>
+  <div class="footer__bottom"><span>© 2026 МИК</span><picture class="wordmark" aria-hidden="true">
+      <source media="(max-width: 767px)" srcset="assets/wordmark-mobile.svg" width="358" height="102.437">
+      <source media="(max-width: 1023px)" srcset="assets/wordmark-tablet.svg" width="704" height="201.441">
+      <img src="assets/wordmark-desktop.svg" alt="" width="679.393" height="194.4">
+    </picture><a class="footer__policy" href="privacy-policy.pdf?v=3" target="_blank" rel="noopener noreferrer">Политика конфиденциальности</a></div>
+</footer>
+
+<aside class="privacy-notice" aria-label="Использование файлов cookie">
+  <div class="privacy-notice__header">
+    <p class="privacy-notice__summary">На нашем сайте мы используем файлы cookie, чтобы улучшить ваш пользовательский опыт.<br class="privacy-notice__break"> Продолжая им пользоваться, вы соглашаетесь с <a class="privacy-notice__agreement" href="privacy-policy.pdf?v=3" target="_blank" rel="noopener noreferrer">политикой конфиденциальности</a>.</p>
+    <button class="privacy-notice__accept" type="button">Хорошо</button>
+    <button class="privacy-notice__close" type="button" aria-label="Закрыть уведомление">
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</aside>
+
+<script src="js/main.js"></script>
+</body>
+</html>
