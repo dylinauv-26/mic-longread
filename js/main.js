@@ -305,15 +305,23 @@
   const form = $('.form');
   if (form) {
     const input = $('input', form), err = $('.form__err', form), ok = $('.success');
+    // Demo only: record anonymous conversion events, never the email itself.
+    const reachGoal = name => {
+      try { if (typeof window.ym === 'function') window.ym(115173435, 'reachGoal', name); }
+      catch (_) { /* Analytics must not block the demo form. */ }
+    };
+    $('button[type="submit"]', form).addEventListener('click', () => {
+      if (!form.hidden) reachGoal('beta_submit_click');
+    });
     input.addEventListener('input', () => { form.classList.remove('bad'); err.hidden = true; });
     form.addEventListener('submit', ev => {
       ev.preventDefault();
+      if (form.hidden) return; // Only one successful submission per displayed form.
       const v = input.value.trim();
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) { form.classList.add('bad'); err.hidden = false; input.focus(); return; }
-      // TODO: отправка на сервер. Сейчас адрес никуда не уходит — подключите свой endpoint:
-      // fetch('/api/beta', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: v }) })
       $('[data-mail]', ok).textContent = v;
       form.hidden = true; ok.hidden = false;
+      reachGoal('beta_submit_success');
     });
   }
 
