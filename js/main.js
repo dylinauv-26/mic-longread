@@ -315,12 +315,16 @@
       if (e.button === 1) reachGoal('dzen_channel_click');
     });
   });
+  // Measure intent to download on the three call-to-action links, not on submit.
+  $$('[data-beta-download]').forEach(link => {
+    link.addEventListener('click', () => reachGoal('beta_download_click'));
+    link.addEventListener('auxclick', e => {
+      if (e.button === 1) reachGoal('beta_download_click');
+    });
+  });
   const form = $('.form');
   if (form) {
     const input = $('input', form), err = $('.form__err', form), ok = $('.success');
-    $('button[type="submit"]', form).addEventListener('click', () => {
-      if (!form.hidden) reachGoal('beta_submit_click');
-    });
     input.addEventListener('input', () => { form.classList.remove('bad'); err.hidden = true; });
     form.addEventListener('submit', ev => {
       ev.preventDefault();

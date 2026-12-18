@@ -7,7 +7,7 @@
 :root{
   --navy:#2A3550; --slate:#697D9F; --orange:#EE7431; --light:#F4F5F6; --line:rgba(42,53,80,.12);
   --grad:linear-gradient(180deg,#697D9F 0%,#9CABC0 62%,#E3E8FB 100%);
-  --grad-panel:linear-gradient(160deg,#6D80A1 0%,#98A6BE 48%,#E8EBF3 100%);
+  --grad-panel:linear-gradient(168.5deg,#697D9F 0%,#9CABC0 70%,#E3E8FB 112%);
   --grad-dark:linear-gradient(180deg,#2A3550 0%,#2A3550 55%,#4A5878 100%);
   --pad:16px; --r:22px; --ease:cubic-bezier(.2,.7,.2,1);
 }
@@ -277,12 +277,12 @@ body{font-family:Manrope,'Inter',system-ui,-apple-system,'Segoe UI',sans-serif}
 .doc__raw svg{opacity:.66}
 .panel__skip{box-shadow:none;font-weight:500}
 .chips span{font-weight:600;background:#ffffff0f;border-color:#ffffff29;color:#ffffffd9;font-size:12px;padding:7px 12px}
-.panel{background:linear-gradient(155deg,#697D9F 0%,#97A6BE 48%,#F0F1F4 100%)}
+.panel{background:var(--grad-panel)}
 .fstate p{line-height:1.4;letter-spacing:-.01em}
 .fstate h3{font-weight:600}
 @media(max-width:767px){
  .header{height:66px;padding-block:12px}.logo{font-size:28px}.hero{height:663px;padding-top:40px}.hero__stage{position:absolute;left:0;top:374px;height:252px;margin:0}.hero__lead{max-width:334px}.hero__text{gap:16px}.hero .stage{width:559px;height:394px}.hero__text .btn{padding:20px 40px}.hero::before{display:none}
- .h1{font-size:clamp(27px,9.23vw,36px)}.h2{font-size:30px}.section{padding-top:72px}.sec-head{margin-bottom:24px}#problem .acc,#solution .acc,#features .acc{color:inherit}
+ .h1{font-size:clamp(27px,9.23vw,36px)}.h2{font-size:30px}.section{padding-top:72px}.sec-head{margin-bottom:24px}
  .problem__track{height:351px;width:1360px}.pcell{padding-inline:32px}
  .scan{min-height:470px}.scard{padding:16px;min-height:273px}.scard--dark{min-height:281px;padding-top:76px;margin-top:-32px}.solution{gap:12px}.scard .nb{max-width:100%}.scard--light p{max-width:326px}
  .beta{height:364px;padding:32px 20px 68px}.beta__in{max-width:100%}.beta__in>p{margin-top:16px}.form{margin-top:32px}.form input{padding-left:20px}.form .btn{padding:12px 16px}
@@ -290,7 +290,7 @@ body{font-family:Manrope,'Inter',system-ui,-apple-system,'Segoe UI',sans-serif}
 }
 @media(min-width:768px) and (max-width:1023px){
  .header{height:74px}.hero{height:932px;padding-top:64px}.hero__stage{position:absolute;left:0;top:470px;height:460px;margin:0}.hero__lead{max-width:520px}.hero::before{display:none}.hero__text .btn{padding:20px 40px}
- .section{padding-top:110px}.h2{font-size:48px}.sec-head{margin-bottom:40px}#problem .acc,#solution .acc,#features .acc,#faq .acc{color:inherit}
+ .section{padding-top:110px}.h2{font-size:48px}.sec-head{margin-bottom:40px}
  .problem__track{height:400px}.scan{min-height:600px}.scard--dark{min-height:370px}.solution{gap:24px}
  .beta{height:462px;padding:56px 48px 112px}.beta__in{max-width:560px}.wordmark{font-size:clamp(140px,36vw,280px)}.footer__bottom{gap:28px}
 }
@@ -414,6 +414,22 @@ body:has(.privacy-notice:not([hidden])) .footer{padding-bottom:max(118px,var(--n
  .panel{padding-top:16px;padding-bottom:calc(24px - 8px*var(--e))}
  .panel__stage{margin-top:8px}
 }
+
+/* Center the hero copy in the free upper area on phone and tablet.
+   Keep the illustration in normal flow so longer text never overlaps the cards. */
+@media(max-width:767px){
+ .hero{height:auto;min-height:663px;padding-top:0}
+ .hero__text{min-height:390px;justify-content:center;padding-block:24px;flex:none}
+ .hero__stage{position:relative;left:auto;top:auto;flex:none;height:252px;margin:0 0 21px}
+}
+@media(min-width:768px) and (max-width:1023px){
+ .hero{height:auto;min-height:932px;padding-top:0}
+ .hero__text{min-height:470px;justify-content:center;padding-block:24px;flex:none}
+ .hero__stage{position:relative;left:auto;top:auto;flex:none;height:460px;margin:0 0 2px}
+}
+/* Figma's feature palette, stretched downward to keep pale tones out of the copy. */
+.panel .fstate p{opacity:1}
+.panel .chips span{color:#fff}
 
 /* Footer: two navigation groups, original large wordmark, copyright and policy. */
 .footer__top{display:block}
